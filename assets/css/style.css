@@ -930,21 +930,14 @@ section {
 }
 
 
-@media (max-width: 480px) {
+@media (max-width: 764px) {
 
   #lunch-menu-image {
-    margin: 50px 0;
-    background: url(../img/menu-img/lunch-menu.jpg) center top no-repeat;
-    background-size: contain; 
-    width: auto;
-    height: 300px;
+    height: 350px;
   }
 
   #lunch-menu-image2 {
-    background: url(../img/menu-img/lunch-menu2.jpg) center top no-repeat;
-    background-size: contain; 
-    width: auto;
-    height: 150px;
+    height: 350px;
   }
 
 }
@@ -997,7 +990,7 @@ section {
 }
 
 
-@media (max-width: 480px) {
+@media (max-width: 764px) {
 
   #dinner-menu-section {
     width: 100%; /* 幅を画面幅に合わせる */
@@ -1006,7 +999,7 @@ section {
     background-size: contain; /* 画像全体が収まるように調整 */
     background-position: center; /* 画像を中央寄せ */
     background-attachment: scroll; /* 画像をスクロールに対応 */
-    height: 300px;
+    height: 350px;
   }
 
   #dinner-menu-section .menu-header {

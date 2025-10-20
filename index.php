@@ -6,7 +6,6 @@
         <h1><img class="main-logo"  src="assets/img/main-logo.png" data-aos="fade-up" alt="お食事処 彩かえ"></h1>
     </div>
   </section><!-- End Hero Section -->
-
 <!-- ======= about Section ======= -->
 <main id="main">
   <section id="about">
@@ -101,31 +100,11 @@
   </div>
 </section>
 <!-- End -->
-
-<!-- ======= cloudfanding Section ======= -->
+ <!-- ======= cloudfanding Section ======= -->
 
     <?php include 'templates/cloud_fanding.php'; ?>
 
 <!-- End cloudfanding Section -->
-
-<!-- ======= lanch-menu-section ======= -->
-
-    <?php include 'templates/lanch_menu.php'; ?>
-
-<!-- End lanch-menu-section -->
-
-<!-- ======= dinner-menu-section ======= -->
-
-    <?php include 'templates/dinner_menu.php'; ?>
-
-<!-- End lanch-menu-section -->
-
-<!-- ======= drink-menu-section ======= -->
-
- <?php include 'templates/drink_menu.php'; ?>
-
- <!-- End drink-menu-section -->
-
 <!-- ======= Contact Section ======= -->
 
 <section id="contact" class="contact" data-aos="fade-up">
