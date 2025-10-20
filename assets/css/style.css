@@ -921,6 +921,14 @@ section {
   height: 910px;
 }
 
+#lunch-menu-image2 {
+  margin: 50px 0;
+  background: url(../img/menu-img/lunch-menu2.jpg) center top no-repeat;
+  background-size: contain; 
+  width: auto;
+  height: 910px;
+}
+
 
 @media (max-width: 480px) {
 
@@ -930,6 +938,13 @@ section {
     background-size: contain; 
     width: auto;
     height: 300px;
+  }
+
+  #lunch-menu-image2 {
+    background: url(../img/menu-img/lunch-menu2.jpg) center top no-repeat;
+    background-size: contain; 
+    width: auto;
+    height: 150px;
   }
 
 }

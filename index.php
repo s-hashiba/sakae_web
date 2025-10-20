@@ -128,29 +128,25 @@
 
 <!-- ======= Contact Section ======= -->
 
-    <section id="contact" class="contact" data-aos="fade-up">
+<section id="contact" class="contact" data-aos="fade-up">
       <div class="l-inner">
         <div class="container">
           <p class="contact-discription">
-             お食事処 彩かえ - SAKAE - <br>
-             <br>
-             <br>
-              070-8326-2686
+          <img class="footer-logo" src="assets/img/main-logo.png" loading="lazy" style="width:300px;" alt="彩かえ" /><br>
+              TEL : 070-8326-2686
              <br>
              Mail : sakae.biratori@gmail.com
              <br>
-            <img class="footer-logo" src="assets/img/header/sakae-logo.png" loading="lazy" style="width:250px;" alt="彩かえ" />
+             <br>
           </p>
             <div class=" u-font-size-30 u-text-align-center">
               <span class="u-text-nowrap"> 2024 &copy; お食事処 彩かえ -SAKAE-</span><br>
               <span class="u-text-nowrap">運営:合同会社彩高之光</span>
             </div>
         </div>
-
       </div> 
     </section><!-- End Contact Section -->
-
-
   </main><!-- End #main -->
+
 
 <?php include 'templates/footer.php'; ?>
