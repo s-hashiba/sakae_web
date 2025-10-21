@@ -100,11 +100,26 @@
   </div>
 </section>
 <!-- End -->
- <!-- ======= cloudfanding Section ======= -->
+<!-- ======= cloudfanding Section ======= -->
 
     <?php include 'templates/cloud_fanding.php'; ?>
 
 <!-- End cloudfanding Section -->
+<!-- ======= lunch-menu Section ======= -->
+
+    <?php include 'templates/lanch_menu.php'; ?>
+
+<!-- End dinner-menu Section -->
+<!-- ======= dinner-menu Section ======= -->
+
+    <?php include 'templates/dinner_menu.php'; ?>
+
+<!-- End dinner-menu Section -->
+<!-- ======= drink-menu Section ======= -->
+
+    <?php include 'templates/drink_menu.php'; ?>
+
+<!-- End drink-menu Section -->
 <!-- ======= Contact Section ======= -->
 
 <section id="contact" class="contact" data-aos="fade-up">
