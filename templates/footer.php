@@ -12,6 +12,16 @@
       </div><!-- .l-inner -->
   </footer>
 
+    <div class="sns-fixed-icons">
+
+        <a href="https://x.com/sakaeshokudou?s=21&t=RegCCOLBRHFogQVKC4lrsg" target="_blank" class="sns-icon">
+            <img src="assets/img/icon/X.png" alt="X">
+        </a>
+        <a href="https://www.instagram.com/oshokuji.sakae?igsh=YWFpeHR4NG91bnl4" target="_blank" class="sns-icon">
+            <img src="assets/img/icon/instagram.png" alt="Instagram">
+        </a>
+    </div>
+
   <a href="https://select-type.com/rsv/?id=_S4ObEkMogI" class="floating-reserve-btn">予約はこちらから</a>
 
   <!-- Vendor JS Files -->
