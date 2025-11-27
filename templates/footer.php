@@ -12,7 +12,7 @@
       </div><!-- .l-inner -->
   </footer>
 
-  <a href="/reserve" class="floating-reserve-btn">予約はこちらから</a>
+  <a href="https://select-type.com/rsv/?id=_S4ObEkMogI" class="floating-reserve-btn">予約はこちらから</a>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
