@@ -83,37 +83,37 @@ color: #2d59ca;
 
 
 /*--------------------------------------------------------------
-# Back to top button
+# reserve button
 --------------------------------------------------------------*/
-.back-to-top {
-  position: fixed;
-  visibility: hidden;
-  opacity: 0;
-  right: 15px;
-  bottom: 15px;
-  z-index: 996;
-  background: #9eb6e7;
-  width: 40px;
-  height: 40px;
-  border-radius: 4px;
-  transition: all 0.4s;
+
+.floating-reserve-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 14px 24px;
+    background-color: #ff5a5f; /* 好きな色に変更可能 */
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    z-index: 9999;
 }
 
-.back-to-top i {
-  font-size: 28px;
-  color: #2d59ca;
-  line-height: 0;
+.floating-reserve-btn:hover {
+    opacity: 0.8;
 }
 
-.back-to-top:hover {
-  background: #2d59ca;
-  color: #fff;
+@media (max-width: 768px) {
+    .floating-reserve-btn {
+        padding: 12px 20px;
+        font-size: 15px;
+        right: 16px;
+        bottom: 16px;
+    }
 }
 
-.back-to-top.active {
-  visibility: visible;
-  opacity: 1;
-}
 
 /*--------------------------------------------------------------
 # Disable AOS delay on mobile
@@ -938,6 +938,7 @@ section {
 
   #lunch-menu-image2 {
     height: 350px;
+    margin: 10px 0;
   }
 
 }
